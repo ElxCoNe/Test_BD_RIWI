@@ -1,0 +1,22 @@
+id,name,category_id,sku,unit_price,supplier_id
+1,Laptop HP Pavilion 15,1,LPT-HP-001,3500000,1
+2,Mouse Logitech G203,2,MSE-LOG-001,120000,2
+3,USB Kingston 64GB,2,USB-KIN-64,45000,2
+4,Silla Ergonomica Office,3,CHR-ERG-005,450000,3
+5,Monitor Samsung 24,1,MON-SAM-24,600000,1
+6,Teclado Mecanico Redragon,2,KBD-MEC-002,250000,4
+7,Escritorio Estandar Blanco,3,DSK-STD-100,320000,3
+8,Lampara LED Escritorio,3,LMP-LED-001,80000,5
+9,Audifonos Sony WH-1000,2,HDP-SNY-005,1200000,6
+10,iPad Air 64GB,1,TAB-APP-009,2800000,1
+11,Funda iPad Air,2,CS-TAB-009,90000,2
+12,Monitor LG 27 UltraGear,1,MON-LG-27,1100000,1
+13,Cable HDMI 2.0 3m,2,CBL-HDMI-003,35000,7
+14,Sofa Cama Gris,3,SF-LIV-002,1500000,3
+15,Impresora Epson EcoTank,1,PRT-EPS-004,950000,8
+16,Resma Papel Carta 500,4,PPR-RSM-500,25000,9
+17,Parlante JBL Flip 6,1,SPK-JBL-005,550000,6
+18,Cafetera Oster 12 Tazas,5,CFT-OST-001,180000,10
+19,Batidora Inmersion,5,BTR-IMU-002,120000,10
+20,Microfono Shure SM58,1,MIC-SHR-058,450000,6
+21,Marcadores Sharpie x12,4,MKR-SHR-012,35000,9

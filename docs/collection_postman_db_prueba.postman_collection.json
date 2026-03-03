@@ -1,0 +1,259 @@
+{
+	"info": {
+		"_postman_id": "6f391506-87f6-4575-8534-80458e99cca7",
+		"name": "collection_postman_db_prueba",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46824210",
+		"_collection_link": "https://juanchernandez.postman.co/workspace/d2450cf7-bc29-4c8d-8ea7-346dada5ca83/collection/46824210-6f391506-87f6-4575-8534-80458e99cca7?action=share&source=collection_link&creator=46824210"
+	},
+	"item": [
+		{
+			"name": "suppliers",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "archivo",
+							"type": "file",
+							"src": "/home/cohorte5/Música/supplier.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/upload/suppliers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"upload",
+						"suppliers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "categories",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "archivo",
+							"type": "file",
+							"src": "/home/cohorte5/Música/category.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/upload/categories",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"upload",
+						"categories"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "customers",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "archivo",
+							"type": "file",
+							"src": "/home/cohorte5/Música/customer.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/upload/customers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"upload",
+						"customers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "products",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "archivo",
+							"type": "file",
+							"src": "/home/cohorte5/Música/product.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/upload/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"upload",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "transactionPrincipal",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "archivo",
+							"type": "file",
+							"src": "/home/cohorte5/Música/transaction_principal.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/upload/transactionPrincipal",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"upload",
+						"transactionPrincipal"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "transactionDetails",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "archivo",
+							"type": "file",
+							"src": "/home/cohorte5/Música/transaction_detail.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/upload/transactionDetails",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"upload",
+						"transactionDetails"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete_supplier",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": []
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/supplier/11",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"supplier",
+						"11"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create_supplier",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"id\": 11,\n  \"name\": \"prueba\",\n  \"email\": \"prueba@gmail.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/supplier",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"supplier"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

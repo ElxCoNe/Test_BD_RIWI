@@ -1,0 +1,81 @@
+[{
+  "_id": {
+    "$oid": "69a621623ce6b05595e1228c"
+  },
+  "action": "INSERT supplier",
+  "created_at": {
+    "$date": "2026-03-02T23:46:42.210Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a622f7cd2d1c6513ec3be7"
+  },
+  "action": "INSERT category",
+  "created_at": {
+    "$date": "2026-03-02T23:53:27.257Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a62483586b6e8a0f702b87"
+  },
+  "action": "INSERT customer",
+  "created_at": {
+    "$date": "2026-03-03T00:00:03.005Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a62693771913c8d74d7fab"
+  },
+  "action": "INSERT product",
+  "created_at": {
+    "$date": "2026-03-03T00:08:51.597Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a62d48cffb7dfffe4a45cd"
+  },
+  "action": "INSERT transaction_principal",
+  "created_at": {
+    "$date": "2026-03-03T00:37:28.185Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a630df51bc004cfd81c520"
+  },
+  "action": "INSERT transaction_detail",
+  "created_at": {
+    "$date": "2026-03-03T00:52:47.402Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a63cec585baeebf0f654ad"
+  },
+  "action": "CREATE supplier",
+  "created_at": {
+    "$date": "2026-03-03T01:44:12.614Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a63d36585baeebf0f654ae"
+  },
+  "action": "DELETE supplier",
+  "created_at": {
+    "$date": "2026-03-03T01:45:26.376Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a63e7fcd1877c26844f15d"
+  },
+  "action": "UPDATE supplier",
+  "created_at": {
+    "$date": "2026-03-03T01:50:55.748Z"
+  }
+}]
